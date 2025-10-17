@@ -1,0 +1,11 @@
+//
+//  Config.prod.xcconfig
+//  Clubwerkstatt
+//
+//  Created by David Hoyer on 17.10.25.
+//
+
+#include? "Base.xcconfig"
+ENVIRONMENT = PROD
+API_BASE_URL = https://api.clubwerkstatt.at
+FEATURE_PAYWALL = YES

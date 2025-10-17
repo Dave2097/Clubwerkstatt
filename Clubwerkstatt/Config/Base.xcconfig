@@ -1,0 +1,8 @@
+//
+//  Base.xcconfig
+//  Clubwerkstatt
+//
+//  Created by David Hoyer on 17.10.25.
+//
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) $(ENVIRONMENT)

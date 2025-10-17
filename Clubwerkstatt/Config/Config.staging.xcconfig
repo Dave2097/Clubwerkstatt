@@ -1,0 +1,11 @@
+//
+//  Config.staging.xcconfig
+//  Clubwerkstatt
+//
+//  Created by David Hoyer on 17.10.25.
+//
+
+#include? "Base.xcconfig"
+ENVIRONMENT = STAGING
+API_BASE_URL = https://staging.api.clubwerkstatt.at
+FEATURE_PAYWALL = YES
